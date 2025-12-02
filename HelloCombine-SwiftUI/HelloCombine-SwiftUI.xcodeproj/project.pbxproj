@@ -7,32 +7,19 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		7AA832DA2EDD8D460041F9B2 /* HelloCombine.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HelloCombine.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7A38B5772EDF2B1F002E6604 /* HelloCombine-SwiftUI.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "HelloCombine-SwiftUI.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
-/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		7AA832EC2EDD8D470041F9B2 /* Exceptions for "HelloCombine" folder in "HelloCombine" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Info.plist,
-			);
-			target = 7AA832D92EDD8D460041F9B2 /* HelloCombine */;
-		};
-/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
-
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		7AA832DC2EDD8D460041F9B2 /* HelloCombine */ = {
+		7A38B5792EDF2B1F002E6604 /* HelloCombine-SwiftUI */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				7AA832EC2EDD8D470041F9B2 /* Exceptions for "HelloCombine" folder in "HelloCombine" target */,
-			);
-			path = HelloCombine;
+			path = "HelloCombine-SwiftUI";
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		7AA832D72EDD8D460041F9B2 /* Frameworks */ = {
+		7A38B5742EDF2B1F002E6604 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -42,18 +29,18 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		7AA832D12EDD8D460041F9B2 = {
+		7A38B56E2EDF2B1F002E6604 = {
 			isa = PBXGroup;
 			children = (
-				7AA832DC2EDD8D460041F9B2 /* HelloCombine */,
-				7AA832DB2EDD8D460041F9B2 /* Products */,
+				7A38B5792EDF2B1F002E6604 /* HelloCombine-SwiftUI */,
+				7A38B5782EDF2B1F002E6604 /* Products */,
 			);
 			sourceTree = "<group>";
 		};
-		7AA832DB2EDD8D460041F9B2 /* Products */ = {
+		7A38B5782EDF2B1F002E6604 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				7AA832DA2EDD8D460041F9B2 /* HelloCombine.app */,
+				7A38B5772EDF2B1F002E6604 /* HelloCombine-SwiftUI.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -61,64 +48,64 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		7AA832D92EDD8D460041F9B2 /* HelloCombine */ = {
+		7A38B5762EDF2B1F002E6604 /* HelloCombine-SwiftUI */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 7AA832ED2EDD8D470041F9B2 /* Build configuration list for PBXNativeTarget "HelloCombine" */;
+			buildConfigurationList = 7A38B5822EDF2B21002E6604 /* Build configuration list for PBXNativeTarget "HelloCombine-SwiftUI" */;
 			buildPhases = (
-				7AA832D62EDD8D460041F9B2 /* Sources */,
-				7AA832D72EDD8D460041F9B2 /* Frameworks */,
-				7AA832D82EDD8D460041F9B2 /* Resources */,
+				7A38B5732EDF2B1F002E6604 /* Sources */,
+				7A38B5742EDF2B1F002E6604 /* Frameworks */,
+				7A38B5752EDF2B1F002E6604 /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				7AA832DC2EDD8D460041F9B2 /* HelloCombine */,
+				7A38B5792EDF2B1F002E6604 /* HelloCombine-SwiftUI */,
 			);
-			name = HelloCombine;
+			name = "HelloCombine-SwiftUI";
 			packageProductDependencies = (
 			);
-			productName = HelloCombine;
-			productReference = 7AA832DA2EDD8D460041F9B2 /* HelloCombine.app */;
+			productName = "HelloCombine-SwiftUI";
+			productReference = 7A38B5772EDF2B1F002E6604 /* HelloCombine-SwiftUI.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		7AA832D22EDD8D460041F9B2 /* Project object */ = {
+		7A38B56F2EDF2B1F002E6604 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 1630;
 				LastUpgradeCheck = 1630;
 				TargetAttributes = {
-					7AA832D92EDD8D460041F9B2 = {
+					7A38B5762EDF2B1F002E6604 = {
 						CreatedOnToolsVersion = 16.3;
 					};
 				};
 			};
-			buildConfigurationList = 7AA832D52EDD8D460041F9B2 /* Build configuration list for PBXProject "HelloCombine" */;
+			buildConfigurationList = 7A38B5722EDF2B1F002E6604 /* Build configuration list for PBXProject "HelloCombine-SwiftUI" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
 				en,
 				Base,
 			);
-			mainGroup = 7AA832D12EDD8D460041F9B2;
+			mainGroup = 7A38B56E2EDF2B1F002E6604;
 			minimizedProjectReferenceProxies = 1;
 			preferredProjectObjectVersion = 77;
-			productRefGroup = 7AA832DB2EDD8D460041F9B2 /* Products */;
+			productRefGroup = 7A38B5782EDF2B1F002E6604 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				7AA832D92EDD8D460041F9B2 /* HelloCombine */,
+				7A38B5762EDF2B1F002E6604 /* HelloCombine-SwiftUI */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		7AA832D82EDD8D460041F9B2 /* Resources */ = {
+		7A38B5752EDF2B1F002E6604 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -128,7 +115,7 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		7AA832D62EDD8D460041F9B2 /* Sources */ = {
+		7A38B5732EDF2B1F002E6604 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -138,63 +125,7 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin XCBuildConfiguration section */
-		7AA832EE2EDD8D470041F9B2 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 5V6XBV52JL;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = HelloCombine/Info.plist;
-				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.vmhieu.HelloCombine;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Debug;
-		};
-		7AA832EF2EDD8D470041F9B2 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 5V6XBV52JL;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = HelloCombine/Info.plist;
-				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.vmhieu.HelloCombine;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Release;
-		};
-		7AA832F02EDD8D470041F9B2 /* Debug */ = {
+		7A38B5802EDF2B21002E6604 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -258,7 +189,7 @@
 			};
 			name = Debug;
 		};
-		7AA832F12EDD8D470041F9B2 /* Release */ = {
+		7A38B5812EDF2B21002E6604 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -315,28 +246,84 @@
 			};
 			name = Release;
 		};
+		7A38B5832EDF2B21002E6604 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5V6XBV52JL;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.vmhieu.HelloCombine-SwiftUI";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		7A38B5842EDF2B21002E6604 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5V6XBV52JL;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.vmhieu.HelloCombine-SwiftUI";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		7AA832D52EDD8D460041F9B2 /* Build configuration list for PBXProject "HelloCombine" */ = {
+		7A38B5722EDF2B1F002E6604 /* Build configuration list for PBXProject "HelloCombine-SwiftUI" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				7AA832F02EDD8D470041F9B2 /* Debug */,
-				7AA832F12EDD8D470041F9B2 /* Release */,
+				7A38B5802EDF2B21002E6604 /* Debug */,
+				7A38B5812EDF2B21002E6604 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		7AA832ED2EDD8D470041F9B2 /* Build configuration list for PBXNativeTarget "HelloCombine" */ = {
+		7A38B5822EDF2B21002E6604 /* Build configuration list for PBXNativeTarget "HelloCombine-SwiftUI" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				7AA832EE2EDD8D470041F9B2 /* Debug */,
-				7AA832EF2EDD8D470041F9B2 /* Release */,
+				7A38B5832EDF2B21002E6604 /* Debug */,
+				7A38B5842EDF2B21002E6604 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
 	};
-	rootObject = 7AA832D22EDD8D460041F9B2 /* Project object */;
+	rootObject = 7A38B56F2EDF2B1F002E6604 /* Project object */;
 }
