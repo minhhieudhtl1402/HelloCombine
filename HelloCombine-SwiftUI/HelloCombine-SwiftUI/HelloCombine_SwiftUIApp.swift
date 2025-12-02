@@ -9,6 +9,7 @@ import SwiftUI
 
 @main
 struct HelloCombine_SwiftUIApp: App {
+  
     var body: some Scene {
         WindowGroup {
             ContentView()
